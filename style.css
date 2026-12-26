@@ -399,14 +399,33 @@ p {
 table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.92rem;
+  font-size: 0.9rem;
 }
 
 th,
 td {
-  padding: 0.55rem 0.75rem;
+  padding: 0.5rem 0.65rem;
   text-align: left;
   border-bottom: 1px solid var(--border);
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 0 0.9rem;
+  }
+
+  .project-card {
+    padding: 1.05rem;
+  }
+
+  table {
+    font-size: 0.82rem;
+  }
+
+  th,
+  td {
+    padding: 0.45rem 0.4rem;
+  }
 }
 
 thead th {
