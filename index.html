@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dominic Larkin — Remote Sensing &amp; GIS Portfolio</title>
+  <meta name="description" content="Geography student at CSU Chico focused on remote sensing and GIS. Projects using Google Earth Engine, Landsat 8, Sentinel-2, and ArcGIS Pro.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-brand" href="#about">Dominic Larkin</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="about" class="section hero">
+      <div class="container">
+        <p class="eyebrow">Geography (Land Use Planning) &middot; CSU Chico</p>
+        <h1>Dominic Larkin</h1>
+        <p class="lead">
+          Geography student at California State University, Chico focused on remote sensing and GIS.
+          I work with ArcGIS Pro and Google Earth Engine on satellite imagery analyses in Butte County,
+          and I am currently learning Python and JavaScript to automate geospatial workflows.
+        </p>
+        <p class="bio-detail">
+          Before transferring to CSU Chico, I completed an A.A. in Social and Behavioral Sciences at Butte College.
+          Outside of school, I bring six years of customer service experience in Chico, including four years as a Shift Leader.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-secondary" href="Dominic%20Larkin%20Resume%20Web.pdf" download="Dominic Larkin Resume Web.pdf">Download Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Projects</h2>
+          <p class="section-intro">
+            Two Butte County remote sensing analyses built in Google Earth Engine using Landsat 8 and Sentinel-2 imagery.
+          </p>
+        </div>
+
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <p class="project-meta">December 2026 &middot; Butte County, CA</p>
+              <h3>Camp Fire Burn Severity and Recovery</h3>
+            </div>
+            <a class="repo-link" href="https://github.com/dlark23geog/camp-fire-severity-recovery" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+
+          <p>
+            Burn severity mapping and vegetation recovery analysis of the November 8, 2018 Camp Fire
+            (about 153,700 acres, including Paradise, Magalia, and Concow) using 30 m Landsat 8 Collection 2
+            Level-2 surface reflectance imagery in Google Earth Engine. Cloud- and shadow-masked median summer
+            composites (June&ndash;September, 2017&ndash;2025) were used to compute dNBR between summer 2018 and
+            summer 2019, compare results with the official USFS/USGS MTBS severity map, and track mean summer NDVI
+            recovery through 2025.
+          </p>
+
+          <ul class="tag-list" aria-label="Tools used">
+            <li>Google Earth Engine</li>
+            <li>JavaScript (learning)</li>
+            <li>Landsat 8</li>
+            <li>MTBS (USFS/USGS)</li>
+          </ul>
+
+          <div class="figure-stack">
+            <figure class="project-figure">
+              <img
+                src="images/camp-fire-severity.jpg"
+                alt="Classified burn severity map of the 2018 Camp Fire inside the MTBS fire perimeter in Butte County, showing unburned, low, moderate, and high dNBR classes derived from summer 2018 and 2019 Landsat 8 imagery."
+                width="900"
+                height="774"
+                loading="lazy"
+              >
+              <ul class="legend" aria-label="Burn severity color legend">
+                <li><span class="swatch swatch-unburned" aria-hidden="true"></span>Green = Unburned</li>
+                <li><span class="swatch swatch-low" aria-hidden="true"></span>Light yellow = Low</li>
+                <li><span class="swatch swatch-moderate" aria-hidden="true"></span>Orange = Moderate</li>
+                <li><span class="swatch swatch-high" aria-hidden="true"></span>Red = High</li>
+              </ul>
+              <figcaption>
+                Classified Landsat 8 dNBR burn severity inside the 153,685-acre MTBS fire perimeter using standard USGS thresholds (Key and Benson), with 40% of the area burned at moderate or high severity.
+              </figcaption>
+            </figure>
+
+            <div class="table-wrap" role="region" aria-label="Camp Fire burn severity acreage table">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Severity Class</th>
+                    <th scope="col">dNBR Range</th>
+                    <th scope="col" class="num">Acres</th>
+                    <th scope="col" class="num">Share</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Unburned</td>
+                    <td>&lt; 0.10</td>
+                    <td class="num">54,775</td>
+                    <td class="num">36%</td>
+                  </tr>
+                  <tr>
+                    <td>Low</td>
+                    <td>0.10 &ndash; 0.27</td>
+                    <td class="num">37,377</td>
+                    <td class="num">24%</td>
+                  </tr>
+                  <tr>
+                    <td>Moderate</td>
+                    <td>0.27 &ndash; 0.66</td>
+                    <td class="num">52,933</td>
+                    <td class="num">34%</td>
+                  </tr>
+                  <tr>
+                    <td>High</td>
+                    <td>&ge; 0.66</td>
+                    <td class="num">8,600</td>
+                    <td class="num">6%</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <th scope="row">Total (MTBS perimeter)</th>
+                    <td></td>
+                    <td class="num">153,685</td>
+                    <td class="num">100%</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <figure class="project-figure">
+              <img
+                src="images/camp-fire-recovery.png"
+                alt="Line chart of mean summer NDVI inside the Camp Fire perimeter from 2017 to 2025, comparing the full burn area against high-severity pixels."
+                width="2352"
+                height="1019"
+                loading="lazy"
+              >
+              <figcaption>
+                Mean summer NDVI from 2017 to 2025 shows burn-wide vegetation recovering about half of its post-fire loss (~0.61 to 0.45 to ~0.53) and high-severity areas recovering roughly 60% (~0.81 to 0.32 to ~0.62), with a 2021 drought dip and a 2023 wet-winter rebound.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="takeaways">
+            <h4>Key findings</h4>
+            <ul>
+              <li>
+                <strong>Thresholds shape severity maps:</strong> Official MTBS analysts used lower dNBR cutoffs (0.06, 0.30, and 0.57 vs. standard 0.10, 0.27, and 0.66), classifying areas such as Concow and Magalia (~0.66&ndash;0.69) firmly as high severity.
+              </li>
+              <li>
+                <strong>dNBR tracks vegetation, not structures:</strong> Downtown Paradise scored about 0.16 (&ldquo;low&rdquo;) because urban pixels have little vegetation to lose, and clipping to the fire perimeter kept harvested farmland outside the burn from flagging as high dNBR.
+              </li>
+              <li>
+                <strong>Higher NDVI does not mean the forest returned:</strong> High-severity areas now sit above the burn-wide NDVI average because dense shrubs (manzanita, ceanothus, resprouting oaks) are growing where conifer forest stood; telling shrubs from trees would require structural data such as lidar.
+              </li>
+            </ul>
+          </div>
+
+          <p class="repo-more">
+            See the <a href="https://github.com/dlark23geog/camp-fire-severity-recovery" target="_blank" rel="noopener noreferrer">GitHub repository</a> for the continuous dNBR map, official MTBS comparison map, and Earth Engine script.
+          </p>
+          <p class="ai-note">
+            Built with guidance from an AI assistant (Claude); I ran the analysis, checked results, and wrote the interpretation.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header">
+            <div>
+              <p class="project-meta">December 2026 &middot; Butte County, CA</p>
+              <h3>Butte County NDVI &amp; Crop Mapping</h3>
+            </div>
+            <a class="repo-link" href="https://github.com/dlark23geog/butte-county-ndvi" target="_blank" rel="noopener noreferrer">
+              View on GitHub &rarr;
+            </a>
+          </div>
+
+          <p>
+            Summer 2025 vegetation health mapping across Butte County using a median composite of 124
+            cloud-masked Sentinel-2 Surface Reflectance images (June&ndash;August 2025, clipped to the US Census
+            TIGER 2018 county boundary) in Google Earth Engine. The workflow was then rebuilt and extended in
+            Google Colab with the Earth Engine Python API, pandas, and matplotlib to automate land-cover sampling
+            and extract a full-year 2025 rice field crop calendar.
+          </p>
+
+          <ul class="tag-list" aria-label="Tools used">
+            <li>Google Earth Engine</li>
+            <li>Sentinel-2</li>
+            <li>Python: pandas, matplotlib (learning)</li>
+            <li>JavaScript (learning)</li>
+            <li>Google Colab</li>
+          </ul>
+
+          <div class="figure-stack">
+            <figure class="project-figure">
+              <img
+                src="images/butte-ndvi-map.jpg"
+                alt="Google Earth Engine screenshot displaying the summer 2025 Sentinel-2 NDVI map clipped to Butte County, with dark green irrigated valley farmland contrasting against drier foothills and wildfire burn scars."
+                width="1100"
+                height="547"
+                loading="lazy"
+              >
+              <figcaption>
+                Summer 2025 median NDVI from 124 cloud-masked Sentinel-2 images highlights dark green irrigated rice fields and orchards in the Sacramento Valley alongside dry foothill grasslands and the 2018 Camp Fire and 2024 Park Fire burn scars.
+              </figcaption>
+            </figure>
+
+            <figure class="project-figure">
+              <img
+                src="images/butte-rice-ndvi-2025.png"
+                alt="Line chart tracking 2025 Sentinel-2 NDVI for a Butte County rice field across 58 clear observations, marking the June planting flood and August peak canopy."
+                width="2000"
+                height="800"
+                loading="lazy"
+              >
+              <figcaption>
+                Across 58 clear Sentinel-2 observations in 2025, the rice field shows winter straw-decomposition flooding on February 22 (NDVI &minus;0.41), planting flood on June 2 (&minus;0.09), and peak canopy on August 16 (0.96), 75 days later.
+              </figcaption>
+            </figure>
+
+            <div class="table-wrap" role="region" aria-label="2025 Butte County rice field crop calendar">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Rice Field Event (2025)</th>
+                    <th scope="col">Date</th>
+                    <th scope="col" class="num">NDVI</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Winter flood (post-harvest straw decomposition)</td>
+                    <td>February 22</td>
+                    <td class="num">&minus;0.41</td>
+                  </tr>
+                  <tr>
+                    <td>Planting flood</td>
+                    <td>June 2</td>
+                    <td class="num">&minus;0.09</td>
+                  </tr>
+                  <tr>
+                    <td>Peak canopy (75 days after planting flood)</td>
+                    <td>August 16</td>
+                    <td class="num">0.96</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="takeaways">
+            <h4>Key findings &amp; validation</h4>
+            <ul>
+              <li>
+                <strong>Local land-cover contrast:</strong> Automated Python sampling across seven Butte County locations spanned from 0.92 at a rice field near Richvale and 0.88 at Lower Bidwell Park down to 0.18 at North Table Mountain foothill grassland, 0.04 in downtown Chico, and &minus;0.02 at Lake Oroville, while Camp Fire burn-scar samples varied from 0.17 to 0.70 (Concow) due to uneven regrowth.
+              </li>
+              <li>
+                <strong>Coordinate validation:</strong> Checking the sampled table flagged two misplaced points (downtown Chico initially read 0.56 and Bidwell Park 0.13); correcting the coordinates brought them to 0.04 and 0.88.
+              </li>
+              <li>
+                <strong>Separating flood cycles:</strong> Taking the yearly minimum initially flagged February 22 winter flooding as planting; restricting the planting search to April&ndash;July separated winter straw decomposition from the June 2 planting flood.
+              </li>
+            </ul>
+          </div>
+
+          <p class="repo-more">
+            See the <a href="https://github.com/dlark23geog/butte-county-ndvi" target="_blank" rel="noopener noreferrer">GitHub repository</a> for the true-color composite, Earth Engine script, Python notebook, and daily NDVI CSV.
+          </p>
+          <p class="ai-note">
+            Built with guidance from an AI assistant (Claude); I ran the analysis, checked results, and wrote the interpretation.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="section section-alt">
+      <div class="container">
+        <div class="resume-top">
+          <div>
+            <h2>Resume</h2>
+            <p class="section-intro">Education, skills, coursework, and work experience.</p>
+          </div>
+          <a class="btn btn-primary" href="Dominic%20Larkin%20Resume%20Web.pdf" download="Dominic Larkin Resume Web.pdf">
+            Download Resume (PDF)
+          </a>
+        </div>
+
+        <div class="resume-grid">
+          <div class="resume-col">
+            <div class="resume-block">
+              <h3>Education</h3>
+              <ul class="entry-list">
+                <li>
+                  <div class="entry-title">CSU Chico, Chico, CA &mdash; BA in Geography (Land Use Planning)</div>
+                  <div class="entry-meta">August 2025 &ndash; Expected December 2027 &middot; CSU GPA: 3.77</div>
+                </li>
+                <li>
+                  <div class="entry-title">Butte College, Oroville &mdash; A.A., Social and Behavioral Sciences</div>
+                  <div class="entry-meta">August 2021 &ndash; June 2025</div>
+                </li>
+              </ul>
+            </div>
+
+            <div class="resume-block">
+              <h3>Experience</h3>
+              <ul class="entry-list">
+                <li>
+                  <div class="entry-title">Big Chico Burgers, Chico, CA &mdash; Crew Member</div>
+                  <div class="entry-meta">July 2026 &ndash; Present</div>
+                  <ul class="entry-bullets">
+                    <li>Prepare food and serve customers in a high-volume restaurant.</li>
+                  </ul>
+                </li>
+                <li>
+                  <div class="entry-title">Burger Hut Burgers, Chico, CA &mdash; Shift Leader</div>
+                  <div class="entry-meta">June 2021 &ndash; June 2026</div>
+                  <ul class="entry-bullets">
+                    <li>Promoted to supervise daily operations, opening and closing.</li>
+                    <li>Trained new hires in customer service, food prep, and safety.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="resume-col">
+            <div class="resume-block">
+              <h3>Skills</h3>
+              <dl class="skill-groups">
+                <dt>GIS &amp; Remote Sensing</dt>
+                <dd>ArcGIS Pro (spatial joins, map layouts), Google Earth Engine, Remote Sensing (Sentinel-2, Landsat), GitHub</dd>
+
+                <dt>Currently Learning</dt>
+                <dd>Python (pandas, matplotlib), JavaScript</dd>
+
+                <dt>Workplace &amp; General</dt>
+                <dd>Customer Service, Conflict Resolution, Team Leadership, Training New Employees, Cash Handling, Food Safety, Time Management, Microsoft Office, Google Workspace</dd>
+              </dl>
+            </div>
+
+            <div class="resume-block">
+              <h3>Coursework</h3>
+              <ul class="entry-list">
+                <li>
+                  <div class="entry-title">Intro GIS (GEOG 211)</div>
+                </li>
+                <li>
+                  <div class="entry-title">Remote Sensing</div>
+                  <div class="entry-meta">Spring 2027</div>
+                </li>
+                <li>
+                  <div class="entry-title">DRC Cobalt Region Map &mdash; ArcGIS Pro</div>
+                  <div class="entry-meta">Fall 2026 &middot; Policy brief, Global Economic Geography</div>
+                  <ul class="entry-bullets">
+                    <li>Designed a map of cobalt provinces, cities, and a mine site.</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-intro">
+          The best way to reach me or see my code is by email or GitHub.
+        </p>
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:domsnewchannel@gmail.com">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">domsnewchannel@gmail.com</span>
+          </a>
+          <a class="contact-card" href="https://github.com/dlark23geog" target="_blank" rel="noopener noreferrer">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/dlark23geog</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Dominic Larkin &middot; Geography, CSU Chico</p>
+    </div>
+  </footer>
+</body>
+</html>
