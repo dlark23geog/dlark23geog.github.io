@@ -30,9 +30,9 @@
         <p class="eyebrow">Geography (Land Use Planning) &middot; CSU Chico</p>
         <h1>Dominic Larkin</h1>
         <p class="lead">
-          Geography student at California State University, Chico focused on remote sensing and GIS.
-          I work with ArcGIS Pro and Google Earth Engine on satellite imagery analyses in Butte County,
-          and I am currently learning Python and JavaScript to automate geospatial workflows.
+          I'm a geography student at CSU Chico focused on remote sensing and GIS.
+          I use Google Earth Engine to study satellite imagery of Butte County and ArcGIS Pro to make maps.
+          I'm currently learning Python and JavaScript.
         </p>
         <p class="bio-detail">
           Before transferring to CSU Chico, I completed an A.A. in Social and Behavioral Sciences at Butte College.
@@ -65,13 +65,8 @@
             </a>
           </div>
 
-          <p>
-            Burn severity mapping and vegetation recovery analysis of the November 8, 2018 Camp Fire
-            (about 153,700 acres, including Paradise, Magalia, and Concow) using 30 m Landsat 8 Collection 2
-            Level-2 surface reflectance imagery in Google Earth Engine. Cloud- and shadow-masked median summer
-            composites (June&ndash;September, 2017&ndash;2025) were used to compute dNBR between summer 2018 and
-            summer 2019, compare results with the official USFS/USGS MTBS severity map, and track mean summer NDVI
-            recovery through 2025.
+          <p class="project-summary">
+            I mapped how badly each part of the 2018 Camp Fire burned, and how much of the vegetation had grown back by 2025.
           </p>
 
           <ul class="tag-list" aria-label="Tools used">
@@ -83,81 +78,38 @@
 
           <div class="figure-stack">
             <figure class="project-figure">
-              <img
-                src="images/camp-fire-severity.jpg"
-                alt="Classified burn severity map of the 2018 Camp Fire inside the MTBS fire perimeter in Butte County, showing unburned, low, moderate, and high dNBR classes derived from summer 2018 and 2019 Landsat 8 imagery."
-                width="900"
-                height="774"
-                loading="lazy"
-              >
+              <a class="img-link" href="images/camp-fire-severity.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Camp Fire burn severity map">
+                <img
+                  src="images/camp-fire-severity.jpg"
+                  alt="Classified burn severity map of the 2018 Camp Fire inside the MTBS fire perimeter in Butte County, showing unburned, low, moderate, and high dNBR classes derived from summer 2018 and 2019 Landsat 8 imagery."
+                  width="900"
+                  height="774"
+                  loading="lazy"
+                >
+              </a>
               <ul class="legend" aria-label="Burn severity color legend">
-                <li><span class="swatch swatch-unburned" aria-hidden="true"></span>Green = Unburned</li>
-                <li><span class="swatch swatch-low" aria-hidden="true"></span>Light yellow = Low</li>
-                <li><span class="swatch swatch-moderate" aria-hidden="true"></span>Orange = Moderate</li>
-                <li><span class="swatch swatch-high" aria-hidden="true"></span>Red = High</li>
+                <li><span class="swatch swatch-unburned" aria-hidden="true"></span>Unburned</li>
+                <li><span class="swatch swatch-low" aria-hidden="true"></span>Low</li>
+                <li><span class="swatch swatch-moderate" aria-hidden="true"></span>Moderate</li>
+                <li><span class="swatch swatch-high" aria-hidden="true"></span>High</li>
               </ul>
               <figcaption>
-                Classified Landsat 8 dNBR burn severity inside the 153,685-acre MTBS fire perimeter using standard USGS thresholds (Key and Benson), with 40% of the area burned at moderate or high severity.
+                Burn severity inside the 153,685-acre Camp Fire perimeter, with 40% burned at moderate or high severity.
               </figcaption>
             </figure>
 
-            <div class="table-wrap" role="region" aria-label="Camp Fire burn severity acreage table">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Severity Class</th>
-                    <th scope="col">dNBR Range</th>
-                    <th scope="col" class="num">Acres</th>
-                    <th scope="col" class="num">Share</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Unburned</td>
-                    <td>&lt; 0.10</td>
-                    <td class="num">54,775</td>
-                    <td class="num">36%</td>
-                  </tr>
-                  <tr>
-                    <td>Low</td>
-                    <td>0.10 &ndash; 0.27</td>
-                    <td class="num">37,377</td>
-                    <td class="num">24%</td>
-                  </tr>
-                  <tr>
-                    <td>Moderate</td>
-                    <td>0.27 &ndash; 0.66</td>
-                    <td class="num">52,933</td>
-                    <td class="num">34%</td>
-                  </tr>
-                  <tr>
-                    <td>High</td>
-                    <td>&ge; 0.66</td>
-                    <td class="num">8,600</td>
-                    <td class="num">6%</td>
-                  </tr>
-                </tbody>
-                <tfoot>
-                  <tr>
-                    <th scope="row">Total (MTBS perimeter)</th>
-                    <td></td>
-                    <td class="num">153,685</td>
-                    <td class="num">100%</td>
-                  </tr>
-                </tfoot>
-              </table>
-            </div>
-
             <figure class="project-figure">
-              <img
-                src="images/camp-fire-recovery.png"
-                alt="Line chart of mean summer NDVI inside the Camp Fire perimeter from 2017 to 2025, comparing the full burn area against high-severity pixels."
-                width="2352"
-                height="1019"
-                loading="lazy"
-              >
+              <a class="img-link" href="images/camp-fire-recovery.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Camp Fire vegetation recovery chart">
+                <img
+                  src="images/camp-fire-recovery.png"
+                  alt="Line chart of mean summer NDVI inside the Camp Fire perimeter from 2017 to 2025, comparing the full burn area against high-severity pixels."
+                  width="2195"
+                  height="887"
+                  loading="lazy"
+                >
+              </a>
               <figcaption>
-                Mean summer NDVI from 2017 to 2025 shows burn-wide vegetation recovering about half of its post-fire loss (~0.61 to 0.45 to ~0.53) and high-severity areas recovering roughly 60% (~0.81 to 0.32 to ~0.62), with a 2021 drought dip and a 2023 wet-winter rebound.
+                Mean summer NDVI from 2017 to 2025 shows about half of lost greenness back across the burn area.
               </figcaption>
             </figure>
           </div>
@@ -176,6 +128,69 @@
               </li>
             </ul>
           </div>
+
+          <details class="methods-details">
+            <summary>Methods and data</summary>
+            <div class="details-body">
+              <p>
+                Burn severity mapping and vegetation recovery analysis of the November 8, 2018 Camp Fire
+                (about 153,700 acres, including Paradise, Magalia, and Concow) using 30 m Landsat 8 Collection 2
+                Level-2 surface reflectance imagery in Google Earth Engine. Cloud- and shadow-masked median summer
+                composites (June&ndash;September, 2017&ndash;2025) were used to compute dNBR between summer 2018 and
+                summer 2019 using standard USGS thresholds (Key and Benson), compare results with the official
+                USFS/USGS MTBS severity map, and track mean summer NDVI recovery through 2025 (burn-wide NDVI
+                dropped from ~0.61 to 0.45 and recovered to ~0.53; high-severity pixels dropped from ~0.81 to 0.32
+                and recovered to ~0.62, with a 2021 drought dip and 2023 wet-winter rebound).
+              </p>
+
+              <div class="table-wrap" role="region" aria-label="Camp Fire burn severity acreage table">
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Severity Class</th>
+                      <th scope="col">dNBR Range</th>
+                      <th scope="col" class="num">Acres</th>
+                      <th scope="col" class="num">Share</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Unburned</td>
+                      <td>&lt; 0.10</td>
+                      <td class="num">54,775</td>
+                      <td class="num">36%</td>
+                    </tr>
+                    <tr>
+                      <td>Low</td>
+                      <td>0.10 &ndash; 0.27</td>
+                      <td class="num">37,377</td>
+                      <td class="num">24%</td>
+                    </tr>
+                    <tr>
+                      <td>Moderate</td>
+                      <td>0.27 &ndash; 0.66</td>
+                      <td class="num">52,933</td>
+                      <td class="num">34%</td>
+                    </tr>
+                    <tr>
+                      <td>High</td>
+                      <td>&ge; 0.66</td>
+                      <td class="num">8,600</td>
+                      <td class="num">6%</td>
+                    </tr>
+                  </tbody>
+                  <tfoot>
+                    <tr>
+                      <th scope="row">Total (MTBS perimeter)</th>
+                      <td></td>
+                      <td class="num">153,685</td>
+                      <td class="num">100%</td>
+                    </tr>
+                  </tfoot>
+                </table>
+              </div>
+            </div>
+          </details>
 
           <p class="repo-more">
             See the <a href="https://github.com/dlark23geog/camp-fire-severity-recovery" target="_blank" rel="noopener noreferrer">GitHub repository</a> for the continuous dNBR map, official MTBS comparison map, and Earth Engine script.
@@ -196,12 +211,8 @@
             </a>
           </div>
 
-          <p>
-            Summer 2025 vegetation health mapping across Butte County using a median composite of 124
-            cloud-masked Sentinel-2 Surface Reflectance images (June&ndash;August 2025, clipped to the US Census
-            TIGER 2018 county boundary) in Google Earth Engine. The workflow was then rebuilt and extended in
-            Google Colab with the Earth Engine Python API, pandas, and matplotlib to automate land-cover sampling
-            and extract a full-year 2025 rice field crop calendar.
+          <p class="project-summary">
+            I used satellite images to map plant health across Butte County and track one rice field from flooding to full growth.
           </p>
 
           <ul class="tag-list" aria-label="Tools used">
@@ -214,75 +225,98 @@
 
           <div class="figure-stack">
             <figure class="project-figure">
-              <img
-                src="images/butte-ndvi-map.jpg"
-                alt="Google Earth Engine screenshot displaying the summer 2025 Sentinel-2 NDVI map clipped to Butte County, with dark green irrigated valley farmland contrasting against drier foothills and wildfire burn scars."
-                width="1100"
-                height="547"
-                loading="lazy"
-              >
+              <a class="img-link" href="images/butte-ndvi-map.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size Butte County summer NDVI map">
+                <img
+                  src="images/butte-ndvi-map.jpg"
+                  alt="Summer 2025 Sentinel-2 NDVI map clipped to Butte County, showing dark green irrigated valley farmland, cream foothill grasslands, and brown bare ground and Lake Oroville."
+                  width="900"
+                  height="508"
+                  loading="lazy"
+                >
+              </a>
+              <ul class="legend" aria-label="NDVI vegetation color legend">
+                <li><span class="swatch swatch-ndvi-low" aria-hidden="true"></span>Little or no green vegetation</li>
+                <li><span class="swatch swatch-ndvi-sparse" aria-hidden="true"></span>Sparse</li>
+                <li><span class="swatch swatch-ndvi-dense" aria-hidden="true"></span>Dense, healthy vegetation</li>
+              </ul>
               <figcaption>
-                Summer 2025 median NDVI from 124 cloud-masked Sentinel-2 images highlights dark green irrigated rice fields and orchards in the Sacramento Valley alongside dry foothill grasslands and the 2018 Camp Fire and 2024 Park Fire burn scars.
+                Summer 2025 median NDVI across Butte County from 124 Sentinel-2 images.
               </figcaption>
             </figure>
 
             <figure class="project-figure">
-              <img
-                src="images/butte-rice-ndvi-2025.png"
-                alt="Line chart tracking 2025 Sentinel-2 NDVI for a Butte County rice field across 58 clear observations, marking the June planting flood and August peak canopy."
-                width="2000"
-                height="800"
-                loading="lazy"
-              >
+              <a class="img-link" href="images/butte-rice-ndvi-2025.png" target="_blank" rel="noopener noreferrer" aria-label="Open full-size 2025 Butte County rice field NDVI chart">
+                <img
+                  src="images/butte-rice-ndvi-2025.png"
+                  alt="Line chart tracking 2025 Sentinel-2 NDVI for a Butte County rice field across 58 clear observations, marking the June planting flood and August peak canopy."
+                  width="2000"
+                  height="800"
+                  loading="lazy"
+                >
+              </a>
               <figcaption>
-                Across 58 clear Sentinel-2 observations in 2025, the rice field shows winter straw-decomposition flooding on February 22 (NDVI &minus;0.41), planting flood on June 2 (&minus;0.09), and peak canopy on August 16 (0.96), 75 days later.
+                2025 Sentinel-2 NDVI for one Butte County rice field from winter flooding to August peak canopy.
               </figcaption>
             </figure>
-
-            <div class="table-wrap" role="region" aria-label="2025 Butte County rice field crop calendar">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Rice Field Event (2025)</th>
-                    <th scope="col">Date</th>
-                    <th scope="col" class="num">NDVI</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Winter flood (post-harvest straw decomposition)</td>
-                    <td>February 22</td>
-                    <td class="num">&minus;0.41</td>
-                  </tr>
-                  <tr>
-                    <td>Planting flood</td>
-                    <td>June 2</td>
-                    <td class="num">&minus;0.09</td>
-                  </tr>
-                  <tr>
-                    <td>Peak canopy (75 days after planting flood)</td>
-                    <td>August 16</td>
-                    <td class="num">0.96</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
           </div>
 
           <div class="takeaways">
             <h4>Key findings &amp; validation</h4>
             <ul>
               <li>
-                <strong>Local land-cover contrast:</strong> Automated Python sampling across seven Butte County locations spanned from 0.92 at a rice field near Richvale and 0.88 at Lower Bidwell Park down to 0.18 at North Table Mountain foothill grassland, 0.04 in downtown Chico, and &minus;0.02 at Lake Oroville, while Camp Fire burn-scar samples varied from 0.17 to 0.70 (Concow) due to uneven regrowth.
+                <strong>Local land-cover contrast:</strong> Automated Python sampling across seven Butte County locations spanned from 0.92 at a rice field near Richvale and 0.88 at Lower Bidwell Park down to 0.18 at North Table Mountain foothill grassland, 0.04 in downtown Chico, and &minus;0.02 at Lake Oroville, while Camp Fire burn-scar samples varied from 0.17 to 0.70 (Concow), likely due to uneven regrowth.
               </li>
               <li>
                 <strong>Coordinate validation:</strong> Checking the sampled table flagged two misplaced points (downtown Chico initially read 0.56 and Bidwell Park 0.13); correcting the coordinates brought them to 0.04 and 0.88.
               </li>
               <li>
-                <strong>Separating flood cycles:</strong> Taking the yearly minimum initially flagged February 22 winter flooding as planting; restricting the planting search to April&ndash;July separated winter straw decomposition from the June 2 planting flood.
+                <strong>Separating flood cycles:</strong> Taking the yearly minimum initially flagged February 22 winter flooding as planting; restricting the planting search to April&ndash;July separated winter straw decomposition from the June 2 planting flood (75 days from planting flood to peak canopy).
               </li>
             </ul>
           </div>
+
+          <details class="methods-details">
+            <summary>Methods and data</summary>
+            <div class="details-body">
+              <p>
+                Summer 2025 vegetation health mapping across Butte County using a median composite of 124
+                cloud-masked Sentinel-2 Surface Reflectance images (June&ndash;August 2025, masked with the
+                Scene Classification Layer and clipped to the US Census TIGER 2018 county boundary) in Google
+                Earth Engine. The workflow was then rebuilt and extended in Google Colab with the Earth Engine
+                Python API, pandas, and matplotlib to automate land-cover sampling and extract a full-year 2025
+                rice field crop calendar from 58 clear Sentinel-2 observations.
+              </p>
+
+              <div class="table-wrap" role="region" aria-label="2025 Butte County rice field crop calendar">
+                <table>
+                  <thead>
+                    <tr>
+                      <th scope="col">Rice Field Event (2025)</th>
+                      <th scope="col">Date</th>
+                      <th scope="col" class="num">NDVI</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Winter flood (post-harvest straw decomposition)</td>
+                      <td>February 22</td>
+                      <td class="num">&minus;0.41</td>
+                    </tr>
+                    <tr>
+                      <td>Planting flood</td>
+                      <td>June 2</td>
+                      <td class="num">&minus;0.09</td>
+                    </tr>
+                    <tr>
+                      <td>Peak canopy (75 days after planting flood)</td>
+                      <td>August 16</td>
+                      <td class="num">0.96</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </details>
 
           <p class="repo-more">
             See the <a href="https://github.com/dlark23geog/butte-county-ndvi" target="_blank" rel="noopener noreferrer">GitHub repository</a> for the true-color composite, Earth Engine script, Python notebook, and daily NDVI CSV.
